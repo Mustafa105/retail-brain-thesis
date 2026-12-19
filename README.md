@@ -32,7 +32,7 @@ day, using dummy data for several product categories.
 
 ## The study
 
-I'm testing the prototype with people who work in retail: store managers, assistant managers,
+I'm preparing a study to test the prototype with people who work in retail: store managers, assistant managers,
 department heads, planners and buyers. Each session takes about 30 minutes:
 
 1. a short questionnaire about how you decide today and how you feel about AI at work
@@ -49,7 +49,7 @@ should the AI decide by itself? Does worry about AI and jobs affect how much the
 ## My role
 
 I defined the retail problem, the decisions the app supports, the research questions and the
-study (questionnaire, interview and analysis plan), and I'm running the sessions. I built the app
+study (questionnaire, interview and analysis plan), and I'll run the sessions. I built the app
 with Claude Code (AI-assisted coding): I described what each part should do, tested it and
 decided what to change. Doing it this way let me build a working prototype much bigger than I could
 have coded alone in the time of a thesis.
