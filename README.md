@@ -3,8 +3,8 @@
 This is my Master's thesis project (Management of Innovation and Entrepreneurship, Digital Innovation track,
 Università degli Studi di Milano, 2026):
 
-*From AI Replacement to Human Augmentation. Behavioral Retail Brain: a multi-agent explainable AI
-framework for human/AI collaboration in retail management.*
+*From AI Replacement to Human Augmentation: Designing a Multi-Agent Explainable AI Framework for
+Human–AI Collaboration in Retail Management*
 
 The code is private while the thesis and the study are running. This page explains the idea,
 what the prototype does and how I'm testing it.
