@@ -1,7 +1,7 @@
 # Retail Brain: AI that helps store managers decide, instead of deciding for them
 
 This is my Master's thesis project (Management of Innovation and Entrepreneurship, Digital Innovation track,
-Università degli Studi di Milano, 2026):
+Università degli Studi di Milano, 2027):
 
 *From AI Replacement to Human Augmentation: Designing a Multi-Agent Explainable AI Framework for
 Human–AI Collaboration in Retail Management*
