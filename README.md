@@ -1,7 +1,7 @@
 # Retail Brain: AI that helps store managers decide, instead of deciding for them
 
-This is my Master's thesis project (Digital Innovation & Data-Driven Management, Università degli
-Studi di Milano, 2026):
+This is my Master's thesis project (Management of Innovation and Entrepreneurship, Digital Innovation track,
+Università degli Studi di Milano, 2026):
 
 *From AI Replacement to Human Augmentation. Behavioral Retail Brain: a multi-agent explainable AI
 framework for human/AI collaboration in retail management.*
